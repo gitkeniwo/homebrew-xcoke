@@ -26,5 +26,6 @@ cask "xcoke" do
 
     Background checks need the command-line tool:
       brew install gitkeniwo/xcoke/xcoke
+    Then turn them on in xcoke's Settings.
   EOS
 end

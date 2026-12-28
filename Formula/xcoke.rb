@@ -11,6 +11,18 @@ class Xcoke < Formula
     bin.install "xcoke"
   end
 
+  def caveats
+    <<~EOS
+      Check your setup with:
+        xcoke doctor
+
+      The menu bar app is installed separately:
+        brew install --cask gitkeniwo/xcoke/xcoke
+      It is not notarized, so macOS blocks its first open: allow it in
+      System Settings > Privacy & Security with "Open Anyway".
+    EOS
+  end
+
   test do
     assert_match version.to_s, shell_output("#{bin}/xcoke --version")
   end

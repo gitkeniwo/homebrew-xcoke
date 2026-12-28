@@ -7,16 +7,13 @@ Homebrew tap for **xcoke**, a macOS menu bar app and CLI that keeps your sideloa
 ## Install
 
 ```sh
+brew tap gitkeniwo/xcoke
+brew trust gitkeniwo/xcoke                  # Homebrew asks this for any third-party tap
 brew install --cask gitkeniwo/xcoke/xcoke   # macOS app (Apple Silicon, macOS 15+)
 brew install gitkeniwo/xcoke/xcoke          # xcoke command-line tool
 ```
 
-> Or tap first:
-> ```sh
-> brew tap gitkeniwo/xcoke
-> brew install --cask xcoke
-> brew install xcoke
-> ```
+The app's background checks run the command-line tool, so install both.
 
 ## First Launch (Gatekeeper)
 
@@ -25,6 +22,8 @@ xcoke is ad-hoc signed (not notarized with an Apple Developer ID). macOS will bl
 1. Open **xcoke** once and dismiss the warning.
 2. Open **System Settings › Privacy & Security**.
 3. Click **Open Anyway** next to the xcoke message, then confirm.
+
+This applies to the app. The command-line tool installed by Homebrew opens without it.
 
 ## Requirements
 
